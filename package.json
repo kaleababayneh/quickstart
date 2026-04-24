@@ -1,0 +1,25 @@
+{
+  "name": "trial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@0xkaleab/sdk-js": "^0.2.8",
+    "@cosmjs/proto-signing": "^0.38.1",
+    "@cosmjs/stargate": "^0.38.1",
+    "@lumera-protocol/sdk-js": "0.2.7",
+    "dotenv": "^17.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^5.4.19",
+    "vite-plugin-node-polyfills": "^0.26.0"
+  }
+}
